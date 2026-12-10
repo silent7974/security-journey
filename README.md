@@ -1,7 +1,7 @@
 # Security Learning Journey
 
 Cybersecurity student working toward CompTIA Security+ (SY0-701).
-Documenting my learning process weekly: concepts, labs, and honest reflections.
+Documenting my learning process weekly: concepts, labs, and honest reflections. I use AI assistants to quiz me, check my notes and help draft the weekly compile; the learning, answers and corrections are mine.
 
 **Background**: Final-year cybersecurity student (4.29 CGPA), 
 self-taught networking foundation, ethical hacking fundamentals, and hands-on penetration 
